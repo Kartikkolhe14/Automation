@@ -9,7 +9,7 @@ SAMPLE_NAMES = [
 ]
 
 folder = Path("sample_files")
-folder.mkdir(exist_ok=True)
+folder.mkdir(exist_ok=True) 
 
 for name in SAMPLE_NAMES:
     (folder / name).write_text("sample content")
